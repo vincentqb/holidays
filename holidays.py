@@ -48,7 +48,11 @@ def get_memorialday(year):
 
 
 def get_mlkday(year):
-    """Return Martin Luther King's Day (the third Monday of January) for given year."""
+    """
+    Return Martin Luther King's Day (the third Monday of January) for given year.
+
+    https://en.wikipedia.org/wiki/Martin_Luther_King_Jr._Day
+    """
     return get_nth_weekday_of_month_in_year(3, 0, 1, year)
 
 
