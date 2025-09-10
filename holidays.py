@@ -71,14 +71,14 @@ def get_thanksgiving(year):
     return get_nth_weekday_of_month_in_year(4, 3, 11, year)
 
 
-def get_holidays(years):
+def get_holidays(year):
     return {
-        "columbusday": [get_columbusday(year) for year in years],
-        "fathersday": [get_fathersday(year) for year in years],
-        "laborday": [get_laborday(year) for year in years],
-        "memorialday": [get_memorialday(year) for year in years],
-        "mlkday": [get_mlkday(year) for year in years],
-        "mothersday": [get_mothersday(year) for year in years],
-        "presidentsday": [get_presidentsday(year) for year in years],
-        "thanksgiving": [get_thanksgiving(year) for year in years],
+        "columbusday": get_columbusday(year),
+        "fathersday": get_fathersday(year),
+        "laborday": get_laborday(year),
+        "memorialday": get_memorialday(year),
+        "mlkday": get_mlkday(year),
+        "mothersday": get_mothersday(year),
+        "presidentsday": get_presidentsday(year),
+        "thanksgiving": get_thanksgiving(year),
     }
